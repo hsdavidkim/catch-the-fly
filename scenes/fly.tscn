@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://df3mwtqf04y5l"]
+
+[ext_resource type="Script" uid="uid://c83w58yk72mvq" path="res://scripts/fly.gd" id="1_djddo"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xr3pu"]
+radius = 20.0
+
+[node name="Fly" type="Area2D" unique_id=1398092454]
+script = ExtResource("1_djddo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1325158169]
+shape = SubResource("CircleShape2D_xr3pu")
+
+[node name="ColorRect" type="ColorRect" parent="CollisionShape2D" unique_id=487709235]
+offset_right = 40.0
+offset_bottom = 40.0
+color = Color(0, 0, 0, 1)
